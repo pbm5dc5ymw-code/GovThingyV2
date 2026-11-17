@@ -1,5 +1,5 @@
 """Fill the 1957 columns from the United States Government Organization Manual 1957-58 (revised as of June 1, 1957;
-the only edition). Run after fill1956.py and remove_org_units_1944_1956.py. Page numbers are printed pages:
+the only edition). Run after fill1956.py, remove_org_units_1944_1956.py and verify_rows_1951_1956.py. Page numbers are printed pages:
 PDF = printed + 10 through p. 108, + 8 for pp. 111-513, and + 10 from p. 514 (the scan skips pp. 109-110, which are
 Internal Revenue district lists, and repeats pp. 512-513).
 
@@ -24,8 +24,9 @@ heading; changed units were read on the page images.
   - Verification pass (user request, 2026-11-17): every live row was checked on the page image for the three
     requirements, with the printed page recorded in data/Evidence 1957-1958.xlsx. Ended for lack of evidence: Bureau
     of Economic Affairs (only an Assistant Secretary heading, p. 87), The Alaska Railroad (named in a list of the
-    Office of Territories' functions, p. 230), Alaska Road Commission and Federal Committee on Apprenticeship (not
-    printed). Added: Office of the United States Commissioner General, Brussels Universal and International
+    Office of Territories' functions, p. 230; also ended in 1956 by verify_rows_1951_1956.py), Alaska Road
+    Commission (likewise). Row 311 ("Federal Committee on Apprenticeship") is the Bureau of Apprenticeship and
+    Training, a bold heading with a description (p. 299), so it stays live. Added: Office of the United States Commissioner General, Brussels Universal and International
     Exhibition, 1958 (bold heading with a Creation and Authority paragraph, p. 93).
 Renames keep the same row: Fish and Wildlife Service -> United States Fish and Wildlife Service (190); Emergency
 Procurement Service -> Defense Materials Service (1011, September 7, 1956, p. 405).
@@ -63,9 +64,6 @@ def rows(code, *row_numbers):
 # Verification pass (2026-11-17): every live row checked on the page image; these have no qualifying evidence
 rows(DEAD, 1114)                                # Bureau of Economic Affairs: only the position heading "Assistant
                                                 # Secretary for Economic Affairs" (p. 87)
-rows(DEAD, 211)                                 # The Alaska Railroad: only in the Office of Territories' list of
-                                                # functions (p. 230)
-rows(DEAD, 173, 311)                            # Alaska Road Commission, Federal Committee on Apprenticeship: not printed
 # Independent agencies
 rows(DEAD, 1040)                                # National Security Training Commission: Appendix A only (p. 648)
 rows(DEAD, 1084)                                # Rubber Producing Facilities Disposal Commission: not printed

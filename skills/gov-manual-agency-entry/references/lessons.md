@@ -110,3 +110,9 @@ unit lists and members lists. What worked: group every live row by its candidate
 image at 50 dpi (bold headings and run-ins are readable at that size), check each row on its page, then search and
 render the specific pages for rows whose candidate page was only a list. OCR often cuts bold headings short ("Bureau
 of R", "Civil Aeronautic"), so a missing text match is not proof a heading is missing either.
+
+## Verification of 1951-1956 (2026-11-17)
+Every live row 1951-1956 was checked on page images (data/Evidence 1951-1956.xlsx). Only five row-years failed
+(scripts/verify_rows_1951_1956.py). Lesson: some rows keep an old name for a renamed unit — row 311 "Federal
+Committee on Apprenticeship" is the Bureau of Apprenticeship (and Training). Before ending a row as "not printed",
+read the fill script that last coded it to see which printed unit the row stands for.
