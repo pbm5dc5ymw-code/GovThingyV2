@@ -116,3 +116,10 @@ Every live row 1951-1956 was checked on page images (data/Evidence 1951-1956.xls
 (scripts/verify_rows_1951_1956.py). Lesson: some rows keep an old name for a renamed unit — row 311 "Federal
 Committee on Apprenticeship" is the Bureau of Apprenticeship (and Training). Before ending a row as "not printed",
 read the fill script that last coded it to see which printed unit the row stands for.
+
+## 1959 (2026-11-24)
+The scratchpad is wiped between sessions; the working kit now lives in the repo:
+scripts/manual_kit.py (text, heads, diff, find, grid, rows) and references/row_aliases.json (printed names of
+renamed rows). Workflow per year: `text` -> `heads` for this and last year -> `diff` -> read the changes -> write
+fillYEAR.py -> `rows` on the new sheet -> check every grid image, then search for the rows not confirmed -> set
+failures Dead -> data/Evidence YEAR.xlsx. The 1959-60 scan has a constant offset (+8).
