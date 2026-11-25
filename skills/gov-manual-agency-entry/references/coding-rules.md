@@ -185,3 +185,10 @@ Guide entry), confirmed on the page image, not by text matching alone. Name matc
 members lists, address tables and sentences do not count. Keep the record in data/Evidence <years>.xlsx. Rows with
 no qualifying evidence go Dead that year (and can come back on the same row when the heading returns, e.g. the
 State Bureau of Economic Affairs: Dead 1957, live 1958).
+
+## Decisions made on the written rules (2026-11-25, user asked Claude to decide)
+- National Library of Medicine: added 1957 on as a child of the Public Health Service (bold heading + description
+  every year; a statutory institution like NIH, not an administrative bureau). scripts/add_nlm_1957_1962.py.
+- National Agricultural Library: not added (printed inside Agriculture's Departmental Administration).
+- Guide-only agencies (Commission on Civil Rights, President's Committee on Equal Employment Opportunity, etc.):
+  not added. The Guide rule stands as the user set it: no new rows from the Guide.
