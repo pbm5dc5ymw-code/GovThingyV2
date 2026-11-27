@@ -122,6 +122,13 @@ Specific rules learned:
 - Agencies the manual lists as "established within the Office for Emergency Management" are OEM children.
 - An agency "related" to a department by a dashed line only (e.g. Commission of Fine Arts → Interior) stays standalone.
 - Footnotes on charts can override the drawing (1942: starred agencies "treated as within the EOP").
+- An agency with its own Independent Agencies heading is still a department's child when its text says it is
+  "under the (direction and) supervision of" that Secretary (Canal Zone Government → Army; Seaway Corporation →
+  Defense 1954-58, Commerce 1959-). An officer acting only as "stockholder" is not supervision (Panama Canal Company).
+- Agencies drawn on the line below the Joint Chiefs of Staff and "responsible to the Secretary of Defense through
+  the Joint Chiefs of Staff" are JCS children (Defense Atomic Support, Communications, Intelligence Agencies).
+- Every year: run scripts/parent_check.py on the new sheet and evidence file, read the flagged rows' charts and
+  creation text, and look over each department chart for lines that changed since the previous year.
 
 ## 5. Births, deaths, renames, reappearances
 - **Dead** needs evidence: an Appendix A entry (abolished/transferred/consolidated) or absence from **both**

@@ -136,3 +136,14 @@ New cabinet department (HUD): add it to CABINET in the fill script so its childr
 abolished with their functions given to a new department's Secretary end, and the department's newly created
 administrations are new rows (not renames). Watch for groups that lose their individual headings: State's regional
 bureaus were merged under one "REGIONAL BUREAUS" heading in 1966 and only listed in a sentence.
+
+## Parent check, 1950-1966 (2026-11-27)
+Parents had not been checked systematically since 1956: the image check confirmed each row's formatting, not its
+parent. scripts/parent_check.py now compares each live row's coded department with its page's running head; real
+mismatches are then read on the organization chart and in the creation text. Corrections in
+scripts/fix_parents_1950_1966.py: Saint Lawrence Seaway Development Corporation (Defense 1954-58, Commerce 1959-66),
+Canal Zone Government (Department of the Army 1950-66, "under the supervision of the Secretary of the Army"),
+Defense Atomic Support, Communications and Intelligence Agencies (Joint Chiefs of Staff). Lesson: an agency with its
+own Independent Agencies heading can still be "under the direction and supervision of" a Secretary — that wording
+decides the parent. Per-year procedure now includes: run parent_check.py, and read every department chart for
+changed lines (solid = parent, dashed = not).
