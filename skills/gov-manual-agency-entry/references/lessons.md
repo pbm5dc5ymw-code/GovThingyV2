@@ -130,3 +130,9 @@ run-in "PRESIDENTIAL LIBRARIES (FRANKLIN D. ROOSEVELT LIBRARY; ...).—" became 
 with the libraries only listed in its sentence) and the National Shipping Authority (its run-in became a sentence).
 scripts/fix_1964_rows.py ends them in 1964. Lesson: a run-in recorded last year must be seen again this year on the
 image — the row's own name must start the run-in, not just appear in the paragraph.
+
+## 1966 (2026-11-27)
+New cabinet department (HUD): add it to CABINET in the fill script so its children code as cabinet children. Agencies
+abolished with their functions given to a new department's Secretary end, and the department's newly created
+administrations are new rows (not renames). Watch for groups that lose their individual headings: State's regional
+bureaus were merged under one "REGIONAL BUREAUS" heading in 1966 and only listed in a sentence.
