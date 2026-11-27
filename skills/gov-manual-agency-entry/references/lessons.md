@@ -123,3 +123,10 @@ scripts/manual_kit.py (text, heads, diff, find, grid, rows) and references/row_a
 renamed rows). Workflow per year: `text` -> `heads` for this and last year -> `diff` -> read the changes -> write
 fillYEAR.py -> `rows` on the new sheet -> check every grid image, then search for the rows not confirmed -> set
 failures Dead -> data/Evidence YEAR.xlsx. The 1959-60 scan has a constant offset (+8).
+
+## 1965 (2026-11-27)
+Three 1964 rows had been passed on the earlier editions' wording: the Roosevelt and Truman Libraries (the 1963
+run-in "PRESIDENTIAL LIBRARIES (FRANKLIN D. ROOSEVELT LIBRARY; ...).—" became "OFFICE OF PRESIDENTIAL LIBRARIES.—"
+with the libraries only listed in its sentence) and the National Shipping Authority (its run-in became a sentence).
+scripts/fix_1964_rows.py ends them in 1964. Lesson: a run-in recorded last year must be seen again this year on the
+image — the row's own name must start the run-in, not just appear in the paragraph.
