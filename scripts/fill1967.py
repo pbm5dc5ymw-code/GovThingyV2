@@ -4,7 +4,7 @@ the only edition). Run after fill1966.py and fix_parents_1950_1966.py. Page numb
 
 Rules as for 1957-66 (agency, set off, described; no organizational units; no new rows from the Guide; program run-ins
 are not agencies). Every live row was checked on the page image (manual_kit.py rows; record in data/Evidence
-1967.xlsx) and parents were checked with parent_check.py and the department organization charts (pp. 619-636).
+1967.xlsx) and parents were checked with parent_check.py and organization charts (see the last item).
 
 1967 changes that matter:
   - New cabinet department: Department of Transportation (act of October 15, 1966, in operation April 1, 1967; p. 398;
@@ -31,10 +31,11 @@ are not agencies). Every live row was checked on the page image (manual_kit.py r
     and the Utilization and Disposal Service, whose rows end.
   - Post Office: new Bureau of Research and Engineering (p. 235).
   - Interior: the Virgin Islands Corporation is no longer printed.
-  - Renamed in place: National Archives -> "OFFICE OF THE NATIONAL ARCHIVES.—" run-in (360, p. 475); National
+  - Renames (given new rows by renames_new_rows_1944_1967.py): National Archives -> "OFFICE OF THE NATIONAL ARCHIVES.—" run-in (360, p. 475); National
     Advisory Council on International Monetary and Financial Problems -> ... Policies (890, Guide p. 581).
-  - Parent check: parent_check.py flags only blank running heads and the documented exceptions; every department
-    chart (pp. 619-636, GSA p. 647) agrees with the coding.
+  - Parent check: parent_check.py flags only blank running heads and the documented exceptions. Charts
+    read: State, Treasury, Defense, Post Office, Interior, Agriculture, Commerce, Labor, HEW, HUD, Transportation and
+    GSA. Not read: Executive Office, Army, Navy, Air Force, Justice (pp. 619, 625-628).
 """
 import openpyxl, shutil
 

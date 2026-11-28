@@ -45,7 +45,7 @@ def dept(r,depth=0):
     pr=byname.get((v[3] or '').strip())
     return dept(pr,depth+1) if pr else 'INDEPENDENT'
 KEY={'Department of State':'STATE','Department of the Treasury':'TREASURY','National Military Establishment':'DEFENSE|ARMY|NAVY|AIR FORCE|JOINT',
- 'Department of Justice':'JUSTICE','Post Office Department':'POST OFFICE','Department of the Interior':'INTERIOR','Department of Agriculture':'AGRICULTURE',
+ 'Department of Defense':'DEFENSE|ARMY|NAVY|AIR FORCE|JOINT','Department of Justice':'JUSTICE','Post Office Department':'POST OFFICE','Department of the Interior':'INTERIOR','Department of Agriculture':'AGRICULTURE',
  'Department of Commerce':'COMMERCE','Department of Labor':'LABOR','Department of Health, Education, and Welfare':'HEALTH','Department of Housing and Urban Development':'HOUSING AND URBAN',
  'Executive Office of the President':'EXECUTIVE OFFICE|PRESIDENT'}
 DEPTS='STATE|TREASURY|DEFENSE|ARMY|NAVY|AIR FORCE|JUSTICE|POST OFFICE|INTERIOR|AGRICULTURE|COMMERCE|LABOR|HEALTH|HOUSING AND URBAN|EXECUTIVE OFFICE'

@@ -137,8 +137,10 @@ Specific rules learned:
   liquidated elsewhere, treat as Dead and flag.
 - **Reappearance** (FAQ): if a dead agency reappears, unhide the row and code its new status.
 - **Merged into a new agency**: old rows Dead; new agency gets its own row.
-- **Renamed** — OPEN (see 8). Default: if the sheet already has a row with the new name, old row Dead and
-  use the new row; otherwise keep the existing row.
+- **Renamed or merged** (user rule, 2026-11-28): treat the old row as Dead from the first edition that prints the new
+  name, and append a new row with the printed name (use the existing row if the sheet already has that name). Parent
+  cells use the name in force that year. Spelling or punctuation variants are not renames. Applied to 1944-1967 by
+  scripts/renames_new_rows_1944_1967.py; 1935-1943 untouched. Department of Defense is now its own row (1950-).
 - **Duplicate rows** for the same agency: keep live the row whose name matches the manual's wording
   ("Bureau of the First Assistant Postmaster General", not "Office of ...") and mark the other Dead —
   this is what the hand-entered sheet does. If neither matches, give them identical values.
@@ -163,7 +165,7 @@ Specific rules learned:
 | Question | Default used so far | Hand-entered sheet tends to |
 |---|---|---|
 | Parent level: immediate unit or larger agency? | Immediate unit as printed (SSB, OEM, FHLB Administration) | Skip to the larger agency (FSA, EOP, NHA) |
-| Renamed unit: new row or same row? | Same row unless a new-name row already exists | Old row Dead, new row live |
+| Renamed unit: new row or same row? | Settled 2026-11-28: old row Dead, new row | Old row Dead, new row live |
 | Pre-set blank rows for units that exist | Fill them | Fill them |
 | Which 1943 edition | December 1943 | Mixed June/December |
 | Joint Chiefs of Staff as a row (OSS parent) | Added as "other" | — |

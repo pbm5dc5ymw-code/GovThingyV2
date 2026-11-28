@@ -153,3 +153,9 @@ New Department of Transportation: add it to CABINET. Charts can lag the text ins
 chart still shows The Alaska Railroad after its April 1, 1967 transfer); when the text gives an effective date before
 the edition date and prints the agency in the new department, follow the text and note the conflict. Even-numbered
 chart pages in this scan render upside down with chart.py's rotation; they are still readable.
+
+## Renames get new rows (2026-11-28)
+The user could not find the Cooperative State Research Service because it sat in row 51 under an old name. Renamed and
+merged agencies now get new rows. From fill1968.py on: Defense's parent string is 'Department of Defense', and earlier
+fill scripts' row numbers for renamed agencies are old. Keyed cells may hold 'Yes ' or 'None ': strip before testing.
+Never write "every chart" or "every row" as checked without opening each one (1966 and 1967 notes overstated this).
