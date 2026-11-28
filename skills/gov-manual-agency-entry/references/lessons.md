@@ -147,3 +147,9 @@ Defense Atomic Support, Communications and Intelligence Agencies (Joint Chiefs o
 own Independent Agencies heading can still be "under the direction and supervision of" a Secretary — that wording
 decides the parent. Per-year procedure now includes: run parent_check.py, and read every department chart for
 changed lines (solid = parent, dashed = not).
+
+## 1967 (2026-11-28)
+New Department of Transportation: add it to CABINET. Charts can lag the text inside one edition (the 1967 Interior
+chart still shows The Alaska Railroad after its April 1, 1967 transfer); when the text gives an effective date before
+the edition date and prints the agency in the new department, follow the text and note the conflict. Even-numbered
+chart pages in this scan render upside down with chart.py's rotation; they are still readable.
