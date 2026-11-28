@@ -35,7 +35,7 @@ are not agencies). Every live row was checked on the page image (manual_kit.py r
     Advisory Council on International Monetary and Financial Problems -> ... Policies (890, Guide p. 581).
   - Parent check: parent_check.py flags only blank running heads and the documented exceptions. Charts
     read: State, Treasury, Defense, Post Office, Interior, Agriculture, Commerce, Labor, HEW, HUD, Transportation and
-    GSA. Not read: Executive Office, Army, Navy, Air Force, Justice (pp. 619, 625-628).
+    GSA; Executive Office, Army, Navy, Air Force and Justice were read later (finish_checks_1957_1967.py).
 """
 import openpyxl, shutil
 
