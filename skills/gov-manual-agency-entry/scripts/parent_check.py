@@ -14,7 +14,7 @@ a,b,p2i,T=mk.body(y)
 doc=pymupdf.open(mk.pdfpath(y))
 def head(pg):
     p=doc[p2i[pg]]; H=p.rect.height
-    t=' '.join(s['text'] for bl in p.get_text('dict')['blocks'] for l in bl.get('lines',[]) for s in l['spans'] if l['bbox'][1]<H*.07)
+    t=' '.join(s['text'] for bl in p.get_text('dict')['blocks'] for l in bl.get('lines',[]) for s in l['spans'] if l['bbox'][1]<H*.13)
     t=re.sub(r'\s+',' ',re.sub(r'[^A-Z ,.]','',t.upper())).strip()
     if 'ORGANIZATION MANUAL' in t or not t:
         for q in (pg+1,pg-1):
@@ -24,7 +24,7 @@ def head(pg):
     return t
 def head1(pg):
     p=doc[p2i[pg]]; H=p.rect.height
-    t=' '.join(s['text'] for bl in p.get_text('dict')['blocks'] for l in bl.get('lines',[]) for s in l['spans'] if l['bbox'][1]<H*.07)
+    t=' '.join(s['text'] for bl in p.get_text('dict')['blocks'] for l in bl.get('lines',[]) for s in l['spans'] if l['bbox'][1]<H*.13)
     return re.sub(r'\s+',' ',re.sub(r'[^A-Z ,.]','',t.upper())).strip()
 ws=openpyxl.load_workbook(R+sheet).worksheets[0]
 h={ws.cell(2,c).value:c for c in range(1,ws.max_column+1) if ws.cell(2,c).value}

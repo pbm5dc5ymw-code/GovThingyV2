@@ -159,3 +159,9 @@ The user could not find the Cooperative State Research Service because it sat in
 merged agencies now get new rows. From fill1968.py on: Defense's parent string is 'Department of Defense', and earlier
 fill scripts' row numbers for renamed agencies are old. Keyed cells may hold 'Yes ' or 'None ': strip before testing.
 Never write "every chart" or "every row" as checked without opening each one (1966 and 1967 notes overstated this).
+
+## 1968 (2026-11-28)
+Two independent agencies had been missed (Appalachian Regional Commission 1965, EEOC 1967): a new agency whose heading
+is in the Independent Agencies section can be hidden by a garbled or Guide-filtered diff. Every year, list the running
+heads and centred capitals of the Independent Agencies section and match each to a live row. fill1968.py codes rows by
+name, not row number; copy that form.

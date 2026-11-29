@@ -1,7 +1,7 @@
 """Parent check of 1950-1966 (user request, 2026-11-27). Run after fill1966.py, on the 1935-1966 workbook.
 
 Every live row's coded department was compared with the running head of the page it is verified on (1959-1966),
-and the organization charts were read for the departments in question (Commerce 1957-1966, Defense 1961-1966,
+and the organization charts were read for the departments in question (Commerce 1957-58, 1960-61, 1965-66, Defense 1961-62, 1966,
 HEW 1958/1965, HHFA 1957/1965, and the 1966 department charts (Air Force and Post Office read later, finish_checks_1957_1967.py)). Parent rule order (coding-rules.md section 4):
 chart (solid line) first, then creation text ("under the direction and supervision of ..."), then the section the
 agency is printed in.
