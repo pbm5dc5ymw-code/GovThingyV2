@@ -16,11 +16,11 @@ def head(pg):
     p=doc[p2i[pg]]; H=p.rect.height
     t=' '.join(s['text'] for bl in p.get_text('dict')['blocks'] for l in bl.get('lines',[]) for s in l['spans'] if l['bbox'][1]<H*.13)
     t=re.sub(r'\s+',' ',re.sub(r'[^A-Z ,.]','',t.upper())).strip()
-    if 'ORGANIZATION MANUAL' in t or not t:
+    if 'ORGANIZATION MANUAL' in t or re.search(r'GOVERNMENT MANUA', t) or not t:
         for q in (pg+1,pg-1):
             if a<=q<=b and q!=pg:
                 u=head1(q)
-                if u and 'ORGANIZATION MANUAL' not in u: return u
+                if u and not re.search(r'(ORGANIZATION|GOVERNMENT) MANUA', u): return u
     return t
 def head1(pg):
     p=doc[p2i[pg]]; H=p.rect.height

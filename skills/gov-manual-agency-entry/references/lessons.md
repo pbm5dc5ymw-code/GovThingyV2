@@ -186,3 +186,8 @@ Earning Women"). Keep the row when the section is about that agency and gives it
 only mentioned under a heading for something else (GNMA, FHA). The same pattern hid the Bureau of International
 Scientific and Technological Affairs in 1970-71. A chart box without a description is still not enough (Foreign Economic
 Development Service).
+
+## 1973 (2026-12-01)
+The 1973-74 text layer has soft hyphens and no usable heading fonts, so the heading diff fails. List lines by median type
+size (> 10.2) plus all-caps lines (run-ins are now all-caps lines above the paragraph), then read the pages. parent_check.py
+now also skips the running head "U.S. Government Manual".
