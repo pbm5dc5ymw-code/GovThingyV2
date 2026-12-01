@@ -179,3 +179,10 @@ Every year, match each Guide entry against rows that are Dead that year: existin
 ## 1971 (2026-12-01)
 Compare the department charts with the new rows before finishing: two Commerce primary operating units (National
 Technical Information Service, Office of Telecommunications) were missed by the heading diff and found on the chart.
+
+## 1972 (2026-12-01)
+Labor, State and HUD headings drop "Bureau of"/"Office of"/"Administration" or name a subject ("Labor Statistics", "Wage
+Earning Women"). Keep the row when the section is about that agency and gives its full name; end it when the agency is
+only mentioned under a heading for something else (GNMA, FHA). The same pattern hid the Bureau of International
+Scientific and Technological Affairs in 1970-71. A chart box without a description is still not enough (Foreign Economic
+Development Service).
