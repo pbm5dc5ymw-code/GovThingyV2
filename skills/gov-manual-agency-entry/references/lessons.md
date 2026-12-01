@@ -170,3 +170,8 @@ name, not row number; copy that form.
 1969 text layer is full of soft hyphens (U+00AD): strip "\xad\n" and "\xad " from cache/gYEAR.txt before searching.
 State's bureaus are run-ins again ("BUREAU OF ECONOMIC AFFAIRS.-"). A run-in that only tells the public how to get
 publications is not a description. The scratch folder may be cleared between days: rebuild the venv first.
+
+## 1970 (2026-12-01)
+Every year, match each Guide entry against rows that are Dead that year: existing rows found in the Guide stay live
+(the Committee on Purchases of Blind-Made Products had been wrongly ended in 1964; the UNESCO commission comes back in
+1970). The 1970 scan skips printed pp. 128-129, 158-159, 336-337.
