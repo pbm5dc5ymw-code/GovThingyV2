@@ -175,3 +175,7 @@ publications is not a description. The scratch folder may be cleared between day
 Every year, match each Guide entry against rows that are Dead that year: existing rows found in the Guide stay live
 (the Committee on Purchases of Blind-Made Products had been wrongly ended in 1964; the UNESCO commission comes back in
 1970). The 1970 scan skips printed pp. 128-129, 158-159, 336-337.
+
+## 1971 (2026-12-01)
+Compare the department charts with the new rows before finishing: two Commerce primary operating units (National
+Technical Information Service, Office of Telecommunications) were missed by the heading diff and found on the chart.
