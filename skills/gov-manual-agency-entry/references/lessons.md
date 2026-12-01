@@ -191,3 +191,8 @@ Development Service).
 The 1973-74 text layer has soft hyphens and no usable heading fonts, so the heading diff fails. List lines by median type
 size (> 10.2) plus all-caps lines (run-ins are now all-caps lines above the paragraph), then read the pages. parent_check.py
 now also skips the running head "U.S. Government Manual".
+
+## 1974 (2026-12-01)
+1974-75 is a new clean print: charts sit inside each chapter (PDF pages portrait, rotate 90). When an agency leaves the body,
+look in the Guide before ending it (Delaware and Susquehanna River Basin Commissions moved there). The two National
+Endowments (bold headings 1972-74) were never added; asked the user.
