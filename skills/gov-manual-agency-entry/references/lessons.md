@@ -165,3 +165,8 @@ Two independent agencies had been missed (Appalachian Regional Commission 1965, 
 is in the Independent Agencies section can be hidden by a garbled or Guide-filtered diff. Every year, list the running
 heads and centred capitals of the Independent Agencies section and match each to a live row. fill1968.py codes rows by
 name, not row number; copy that form.
+
+## 1969 (2026-12-01)
+1969 text layer is full of soft hyphens (U+00AD): strip "\xad\n" and "\xad " from cache/gYEAR.txt before searching.
+State's bureaus are run-ins again ("BUREAU OF ECONOMIC AFFAIRS.-"). A run-in that only tells the public how to get
+publications is not a description. The scratch folder may be cleared between days: rebuild the venv first.
