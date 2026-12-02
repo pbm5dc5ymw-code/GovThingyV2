@@ -196,3 +196,8 @@ now also skips the running head "U.S. Government Manual".
 1974-75 is a new clean print: charts sit inside each chapter (PDF pages portrait, rotate 90). When an agency leaves the body,
 look in the Guide before ending it (Delaware and Susquehanna River Basin Commissions moved there). The two National
 Endowments (bold headings 1972-74) were never added; asked the user.
+
+## 1975 (2026-12-02)
+When a new row is inserted mid-list in fillY.py, new-row numbers shift: key the evidence overrides for new rows by name.
+Read the Interior chart against the bureau headings: Defense Electric Power Administration came back with a heading.
+The scan lacks printed pp. 640-641 (Guide); the index was used for the two Guide rows there.
