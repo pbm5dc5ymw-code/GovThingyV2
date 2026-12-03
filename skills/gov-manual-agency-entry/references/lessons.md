@@ -206,3 +206,8 @@ The scan lacks printed pp. 640-641 (Guide); the index was used for the two Guide
 The Guide became a bare list (names and addresses, no descriptions). Rows listed there stay live under the Guide rule;
 rows dropped from the list end. Two rows with the same name (HEW and independent Community Services Administration):
 check the evidence page points at the right one.
+
+## 1977 (2026-12-03)
+Compare every chart box with the sheet: the Federal Grain Inspection Service (new heading) was found only that way.
+Guide rows can be renamed inside the bare-list Guide (savings bond committee, 1976-77): search the Guide for key words
+of each Guide row before ending it. manual_kit EDITION now covers 1950-1995.

@@ -14,7 +14,7 @@ import collections, json, os, re, sys
 
 EDITION = {1944: '1944-06-01', 1945: '1945-02-01', 1946: '1946-01-01', 1947: '1947-02-01', 1948: '1948-01-01',
            1949: '1949-01-01'}
-for _y in range(1950, 1977):
+for _y in range(1950, 1996):
     EDITION[_y] = f'{_y}-01-01'
 CACHE = os.path.join(os.getcwd(), 'cache')
 
