@@ -201,3 +201,8 @@ Endowments (bold headings 1972-74) were never added; asked the user.
 When a new row is inserted mid-list in fillY.py, new-row numbers shift: key the evidence overrides for new rows by name.
 Read the Interior chart against the bureau headings: Defense Electric Power Administration came back with a heading.
 The scan lacks printed pp. 640-641 (Guide); the index was used for the two Guide rows there.
+
+## 1976 (2026-12-03)
+The Guide became a bare list (names and addresses, no descriptions). Rows listed there stay live under the Guide rule;
+rows dropped from the list end. Two rows with the same name (HEW and independent Community Services Administration):
+check the evidence page points at the right one.
