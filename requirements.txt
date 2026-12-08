@@ -1,0 +1,4 @@
+openpyxl
+pymupdf
+pypdf
+pillow

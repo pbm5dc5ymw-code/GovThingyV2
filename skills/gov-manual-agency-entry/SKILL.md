@@ -16,8 +16,11 @@ below is ordered to prevent exactly those failures. Read `references/coding-rule
 year, and skim `references/lessons.md` once.
 
 ## Tools
-- Python with `pypdf`, `pymupdf`, `openpyxl` (create a venv if `pip` is blocked:
-  `python3 -m venv venv && ./venv/bin/pip install pypdf pymupdf openpyxl`).
+- Python with the packages in the repo's `requirements.txt` (create a venv if `pip` is blocked:
+  `python3 -m venv venv && ./venv/bin/pip install -r requirements.txt`).
+- Manual PDFs go in `~/Downloads/GPO-GOVMAN-<edition date>.pdf` (download from govinfo, coding-rules §7).
+- `scripts/manual_kit.py` — edition table, page map (printed page → PDF page) and cached text per year
+  (`cache/g<YEAR>.txt`); the other scripts import it.
 - `scripts/manual_text.py` — extract text, contents/offset, Appendix A changes, section headers, unit
   lists, term search, name presence check. Text is for **finding** things only.
 - `scripts/render_pages.py` — render PDF pages to PNG; read them with the Read tool. Structure (who is
@@ -26,6 +29,13 @@ year, and skim `references/lessons.md` once.
   forward and applies your page-cited changes, appends new rows, and hides dead rows.
 - `scripts/check_sheet.py` — parents live, duplicates agree, earlier years untouched, hidden rows.
 - `scripts/compare_sheets.py` — agreement with a hand-entered tab, differences to TSV.
+- `scripts/evidence.py` — how each row's name is printed that year (heading, run-in, list, sentence only).
+- `scripts/format_crops.py` — contact sheets of the printed lines, to check formatting on the image.
+- `scripts/parent_check.py` — each live row's coded department vs. the running head of its evidence page.
+- `scripts/audit_sheet.py` — whole-sheet audit, all years: invalid codings, parents not live, hidden rows,
+  live-dead-live gaps, same-name rows that disagree, rows never live. Run before handing the sheet over.
+- `scripts/spot_check_sample.py` — random live rows per year (fixed seed) into a checklist xlsx for a
+  hand check against the page images; report errors / rows checked as the error rate.
 
 ## Workflow for one year
 
@@ -72,8 +82,10 @@ National Housing Agency, etc.):
    officials page for this year (this catches carry-forward errors — the most common miss). Use
    `manual_text.py presence` for the whole sheet, then confirm each hit on the page; most are misspelled
    row names or renames.
-3. Spot audit: pick ~20 random live rows and verify each against the page image; report the error rate
-   and fix the cause, not just the row.
+3. `parent_check.py <YEAR> <sheet> <evidence>` and read each department chart for changed lines.
+4. Spot audit: `spot_check_sample.py --years <YEAR>-<YEAR>` (25 rows) and verify each against the page
+   image; report the error rate and fix the cause, not just the row.
+5. `audit_sheet.py` on the new sheet: nothing new should appear for this year.
 
 ### 6. Compare with hand-entered data (when available)
 1. `compare_sheets.py <mine> <hand workbook> "<tab>" <years...>`. Report the *live rows* agreement.

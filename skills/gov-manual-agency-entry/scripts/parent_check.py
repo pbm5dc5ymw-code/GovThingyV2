@@ -6,7 +6,7 @@ Expect some noise from garbled running heads in older scans and from chapter-ope
 the real mismatches on the page image and the organization chart before changing anything (coding-rules.md s. 4).
 """
 import sys, re, openpyxl, pymupdf, json
-R='/Users/leo/Documents/GitHub/GovThingyV2/'
+import os; R=os.path.abspath(os.path.join(os.path.dirname(__file__), '../../..')) + '/'
 y=int(sys.argv[1]); sheet=sys.argv[2]; ev=sys.argv[3]
 sys.path.insert(0,R+'skills/gov-manual-agency-entry/scripts')
 import manual_kit as mk
